@@ -1,14 +1,13 @@
+import Color from "./Color";
 
-import './App.css'
-
-function App() {
-
-
+function Colors({ items }) {
   return (
-    <>
-
-    </>
-  )
+    <ul>
+      {items.map((color) => (
+        <Color key={color.id} name={color.name} />
+      ))}
+    </ul>
+  );
 }
 
-export default App
+export default Colors;
