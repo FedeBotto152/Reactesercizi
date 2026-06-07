@@ -109,3 +109,10 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+@import "tailwindcss";
+
+.welcome {
+  background-color: lightblue;
+  border: 2px solid blue;
+  padding: 10px;
+}
